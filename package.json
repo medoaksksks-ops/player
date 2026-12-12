@@ -1,6 +1,6 @@
 {
-  "name": "flood-server",
-  "version": "2.0.0",
+  "name": "flood-pro-proxy",
+  "version": "4.0.0",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
@@ -8,6 +8,8 @@
   "dependencies": {
     "express": "^4.21.0",
     "axios": "^1.7.7",
-    "uuid": "^10.0.0"
+    "uuid": "^10.0.0",
+    "https-proxy-agent": "^7.0.5",
+    "http-proxy-agent": "^7.0.2"
   }
 }
