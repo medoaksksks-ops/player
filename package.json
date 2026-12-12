@@ -1,18 +1,13 @@
-
 {
-  "name": "vdocipher-chrome-server",
-  "version": "1.0.0",
-  "description": "Railway server that runs VdoCipher player inside latest Chrome with exact headers",
-  "main": "server.js",
+  "name": "flood-server",
+  "version": "2.0.0",
+  "main": "index.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
-  },
-  "engines": {
-    "node": ">=20"
+    "start": "node index.js"
   },
   "dependencies": {
     "express": "^4.21.0",
-    "puppeteer-core": "^23.6.0"
+    "axios": "^1.7.7",
+    "uuid": "^10.0.0"
   }
 }
