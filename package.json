@@ -1,7 +1,7 @@
 {
-  "name": "fakker-railway-sender",
+  "name": "drosak-explorer-railway",
   "version": "1.0.0",
-  "description": "Node.js sender and live dashboard on Railway",
+  "description": "Drosak catalog and lesson videos/files explorer on Railway",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
